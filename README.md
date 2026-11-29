@@ -8,10 +8,10 @@
 
 <h1>Salut, moi c'est Guylain 👋</h1>
 
-<h3>Data Analyst · Digital Marketer · UI/UX & Graphic Designer</h3>
+<h3>Data Analyst · Digital Marketer · Web Designer · Graphic Designer</h3>
 
 <p>
-Je transforme les idées en expériences numériques utiles, intuitives et visuellement fortes.
+Je transforme les idées en expériences numériques modernes centrées sur l'utilisateur, en développant des stratégies digitales basées sur l'analyse des données.
 </p>
 
 <p>
@@ -38,15 +38,15 @@ Je transforme les idées en expériences numériques utiles, intuitives et visue
 const guylain = {
   nom: "Boka Makanya Guylain",
   localisation: "Kinshasa, République Démocratique du Congo 🇨🇩",
-  formation: "Licence en Informatique de Gestion — Analyse & Programmation",
+  formation: "Licence en Informatique de Gestion — Analyse & Programmation (HEC-Kin)",
   domaines: [
     "Data Analysis & Data Science",
-    "Marketing Digital & SEO",
+    "Marketing Digital & SEO/SEM",
     "UI/UX Design & Web Design",
     "Graphic Design",
     "Conception de produits digitaux"
   ],
   actuellement: "Orange Summer Challenge 2026",
-  objectif: "Créer des solutions numériques centrées sur les utilisateurs",
+  objectif: "Créer des solutions numériques modernes centrées sur les utilisateurs",
   langues: ["Français", "Lingala", "Swahili", "Anglais technique"]
 };
